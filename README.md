@@ -25,7 +25,8 @@ jbang alias list fugerit-org
 
 | Tool Name | Default Alias | Description | Repository Link |
 | :--- | :--- | :--- | :--- |
-| `fj-table-migration-tool` | `fj-table-migration-tool` | Metadata-driven JDBC table migration CLI utility (Java 8+ compatible) | [fugerit-org/fj-table-migration-tool](https://github.com/fugerit-org/fj-table-migration-tool) |
+| `fj-table-migration-tool` | `fj-table-migration-tool@fugerit-org` | Metadata-driven JDBC table migration CLI utility (Java 8+ compatible) | [fugerit-org/fj-table-migration-tool](https://github.com/fugerit-org/fj-table-migration-tool) |
+| `github-user-exporter` | `github-user-exporter@fugerit-org` | CLI utility to export and analyze GitHub repository contributors, collaborators, and user metadata to CSV/XLSX (Java 21+) | [fugerit-org/github-user-exporter](https://github.com/fugerit-org/github-user-exporter) |
 
 ---
 
@@ -113,6 +114,60 @@ jbang --deps org.postgresql:postgresql:42.7.2,com.mysql:mysql-connector-j:8.3.0 
 jbang --cp /path/to/proprietary-jdbc-driver.jar \
   fj-table-migration-tool@fugerit-org --config migration.properties
 ```
+
+---
+
+## `github-user-exporter` (v1.0.0)
+
+Fugerit GitHub User Exporter is a CLI utility to fetch contributors, collaborators, and optionally issue/PR authors and assignees from a GitHub repository, enrich accounts with public profile metadata, and export the dataset to **CSV** or **XLSX**.
+
+- **Repository:** [https://github.com/fugerit-org/github-user-exporter](https://github.com/fugerit-org/github-user-exporter)
+- **Maven Central Artifact:** `org.fugerit.java:github-user-exporter:1.0.0`
+- **Runtime Compatibility:** Java 21+ (automatically resolved by JBang)
+
+### Help & Introspection
+
+Display CLI options and usage instructions:
+
+```bash
+jbang github-user-exporter@fugerit-org --help
+# or
+jbang github-user-exporter@fugerit-org -h
+```
+
+### Example Executions
+
+```bash
+# Export repository contributors to CSV (unauthenticated; subject to 60 req/hr GitHub API limit)
+jbang github-user-exporter@fugerit-org \
+  --owner <owner> \
+  --repo <repo> \
+  --format csv \
+  --output export.csv
+
+# Export with a GitHub Personal Access Token (recommended)
+jbang github-user-exporter@fugerit-org \
+  --owner <owner> \
+  --repo <repo> \
+  --format xlsx \
+  --output export.xlsx \
+  --token "$GITHUB_TOKEN"
+
+# Include issue/PR authors and assignees with localized output (en | it)
+jbang github-user-exporter@fugerit-org \
+  -o <owner> \
+  -r <repo> \
+  -f xlsx \
+  -out export.xlsx \
+  --include-issues-mode ALL \
+  -l it \
+  -t "$GITHUB_TOKEN"
+```
+
+### Authentication & Rate Limits
+
+- Passing a GitHub Personal Access Token via `--token` / `-t` (for example, sourcing it from your `GITHUB_TOKEN` environment variable via `--token "$GITHUB_TOKEN"`) is strongly recommended.
+- Unauthenticated GitHub REST API requests are limited to **60 requests/hour**, whereas an authenticated token raises the limit to **5,000 requests/hour**, enables **Collaborator** role detection, and grants access to private repositories. Tokens are never logged.
 
 ---
 

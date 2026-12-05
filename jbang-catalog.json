@@ -53,6 +53,10 @@
         "com.teradata.jdbc:terajdbc:20.00.00.18"
       ],
       "description": "JDBC database table migration tool pre-packaged with the Teradata JDBC driver (20.00.00.18)"
+    },
+    "github-user-exporter": {
+      "script-ref": "org.fugerit.java:github-user-exporter:1.0.0",
+      "description": "Fugerit GitHub User Exporter - CLI utility to export and analyze GitHub user, organization, and repository metadata."
     }
   }
 }
