@@ -25,6 +25,34 @@
         "com.mysql:mysql-connector-j:8.3.0"
       ],
       "description": "JDBC database table migration tool pre-packaged with the MySQL Connector/J driver (8.3.0)"
+    },
+    "fj-table-migration-tool-mariadb": {
+      "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.0",
+      "dependencies": [
+        "org.mariadb.jdbc:mariadb-java-client:3.3.3"
+      ],
+      "description": "JDBC database table migration tool pre-packaged with the MariaDB JDBC driver (3.3.3)"
+    },
+    "fj-table-migration-tool-sqlserver": {
+      "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.0",
+      "dependencies": [
+        "com.microsoft.sqlserver:mssql-jdbc:12.8.1.jre8"
+      ],
+      "description": "JDBC database table migration tool pre-packaged with the Microsoft SQL Server JDBC driver (12.8.1.jre8)"
+    },
+    "fj-table-migration-tool-db2": {
+      "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.0",
+      "dependencies": [
+        "com.ibm.db2:jcc:11.5.9.0"
+      ],
+      "description": "JDBC database table migration tool pre-packaged with the IBM Db2 JDBC driver (11.5.9.0)"
+    },
+    "fj-table-migration-tool-teradata": {
+      "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.0",
+      "dependencies": [
+        "com.teradata.jdbc:terajdbc:20.00.00.18"
+      ],
+      "description": "JDBC database table migration tool pre-packaged with the Teradata JDBC driver (20.00.00.18)"
     }
   }
 }
