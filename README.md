@@ -44,7 +44,11 @@ Display CLI options and usage instructions without connecting to any database:
 
 ```bash
 jbang fj-table-migration-tool@fugerit-org --help
-# or short form:
+```
+
+Short form:
+
+```bash
 jbang fj-table-migration-tool@fugerit-org -h
 ```
 
@@ -53,7 +57,6 @@ jbang fj-table-migration-tool@fugerit-org -h
 Run the base distribution with your migration configuration file (when supplying a driver via `--deps` or classpath):
 
 ```bash
-# With custom configuration
 jbang fj-table-migration-tool@fugerit-org --config migration.properties
 ```
 
@@ -74,43 +77,69 @@ To simplify day-to-day usage, the catalog provides pre-packaged aliases that aut
 
 #### Preset Execution Examples
 
+Run with the PostgreSQL driver pre-wired:
+
 ```bash
-# Run with PostgreSQL driver pre-wired
 jbang fj-table-migration-tool-pg@fugerit-org --config migration.properties
+```
 
-# Run with Oracle driver pre-wired
+Run with the Oracle driver pre-wired:
+
+```bash
 jbang fj-table-migration-tool-oracle@fugerit-org --config migration.properties
+```
 
-# Run with MySQL driver pre-wired
+Run with the MySQL driver pre-wired:
+
+```bash
 jbang fj-table-migration-tool-mysql@fugerit-org --config migration.properties
+```
 
-# Run with MariaDB driver pre-wired
+Run with the MariaDB driver pre-wired:
+
+```bash
 jbang fj-table-migration-tool-mariadb@fugerit-org --config migration.properties
+```
 
-# Run with Microsoft SQL Server driver pre-wired
+Run with the Microsoft SQL Server driver pre-wired:
+
+```bash
 jbang fj-table-migration-tool-sqlserver@fugerit-org --config migration.properties
+```
 
-# Run with IBM Db2 driver pre-wired
+Run with the IBM Db2 driver pre-wired:
+
+```bash
 jbang fj-table-migration-tool-db2@fugerit-org --config migration.properties
+```
 
-# Run with Teradata driver pre-wired
+Run with the Teradata driver pre-wired:
+
+```bash
 jbang fj-table-migration-tool-teradata@fugerit-org --config migration.properties
 ```
 
 ### Ad-Hoc Driver Injection
 
-Use JBang's `--deps` (or `--cp` for local/proprietary JARs) to inject unbundled drivers, alternate driver versions, or multiple drivers for cross-database migrations:
+Use JBang's `--deps` (or `--cp` for local/proprietary JARs) to inject unbundled drivers, alternate driver versions, or multiple drivers for cross-database migrations.
+
+Inject an unbundled JDBC driver from Maven Central on the fly:
 
 ```bash
-# Inject an unbundled JDBC driver from Maven Central on the fly
 jbang --deps com.h2database:h2:2.2.224 \
   fj-table-migration-tool@fugerit-org --config migration.properties
+```
 
-# Cross-database migration with multiple drivers
+Cross-database migration with multiple drivers:
+
+```bash
 jbang --deps org.postgresql:postgresql:42.7.2,com.mysql:mysql-connector-j:8.3.0 \
   fj-table-migration-tool@fugerit-org --config migration.properties
+```
 
-# Use a local proprietary JDBC driver JAR
+Use a local proprietary JDBC driver JAR:
+
+```bash
 jbang --cp /path/to/proprietary-jdbc-driver.jar \
   fj-table-migration-tool@fugerit-org --config migration.properties
 ```
@@ -131,29 +160,50 @@ Display CLI options and usage instructions:
 
 ```bash
 jbang github-user-exporter@fugerit-org --help
-# or
+```
+
+Short form:
+
+```bash
 jbang github-user-exporter@fugerit-org -h
 ```
 
 ### Example Executions
 
+Working example — export contributors of `fugerit-org/fj-doc` to CSV:
+
 ```bash
-# Export repository contributors to CSV (unauthenticated; subject to 60 req/hr GitHub API limit)
+jbang github-user-exporter@fugerit-org \
+  --owner fugerit-org \
+  --repo fj-doc \
+  --format csv \
+  --output ./fj-doc-export.csv
+```
+
+Export repository contributors to CSV (unauthenticated; subject to the 60 req/hr GitHub API limit):
+
+```bash
 jbang github-user-exporter@fugerit-org \
   --owner <owner> \
   --repo <repo> \
   --format csv \
   --output export.csv
+```
 
-# Export with a GitHub Personal Access Token (recommended)
+Export to XLSX with a GitHub Personal Access Token (recommended):
+
+```bash
 jbang github-user-exporter@fugerit-org \
   --owner <owner> \
   --repo <repo> \
   --format xlsx \
   --output export.xlsx \
   --token "$GITHUB_TOKEN"
+```
 
-# Include issue/PR authors and assignees with localized output (en | it)
+Include issue/PR authors and assignees with localized output (`en` | `it`):
+
+```bash
 jbang github-user-exporter@fugerit-org \
   -o <owner> \
   -r <repo> \
