@@ -1,0 +1,29 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [1.0.0] - 2026-12-06
+
+### Added
+
+- Initial `fugerit-org/jbang-catalog` repository setup (`pom.xml`, `.gitignore`, and GitHub Actions CI workflow validating `jbang-catalog.json` syntax and running `mvn -B validate` on Java 21).
+- `fj-table-migration-tool` catalog aliases targeting Maven Central (`org.fugerit.java:fj-table-migration-tool`):
+  - `fj-table-migration-tool` (base distribution without bundled JDBC drivers)
+  - `fj-table-migration-tool-pg` (`org.postgresql:postgresql:42.7.2`)
+  - `fj-table-migration-tool-oracle` (`com.oracle.database.jdbc:ojdbc8:19.3.0.0`)
+  - `fj-table-migration-tool-mysql` (`com.mysql:mysql-connector-j:8.3.0`)
+  - `fj-table-migration-tool-mariadb` (`org.mariadb.jdbc:mariadb-java-client:3.3.3`)
+  - `fj-table-migration-tool-sqlserver` (`com.microsoft.sqlserver:mssql-jdbc:12.8.1.jre8`)
+  - `fj-table-migration-tool-db2` (`com.ibm.db2:jcc:11.5.9.0`)
+  - `fj-table-migration-tool-teradata` (`com.teradata.jdbc:terajdbc:20.00.00.18`)
+- `github-user-exporter` catalog alias targeting `org.fugerit.java:github-user-exporter:1.0.0` with CLI usage examples (including a ready-to-run `fugerit-org/fj-doc` CSV export example) and authentication/rate-limit documentation.
+- Organization-wide catalog documentation in `README.md` with a multi-tool Catalog Index, `--help`/`-h` usage examples, ad-hoc driver injection examples, and individual copyable `bash` blocks for every command.
+
+### Changed
+
+- Updated all `fj-table-migration-tool*` aliases from `1.0.0` to `1.0.1`.
