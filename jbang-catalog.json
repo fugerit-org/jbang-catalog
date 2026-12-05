@@ -1,0 +1,30 @@
+{
+  "$schema": "https://jbang.dev/schemas/jbang-catalog.json",
+  "aliases": {
+    "fj-table-migration-tool": {
+      "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.0",
+      "description": "JDBC database table migration tool (base distribution without bundled JDBC drivers; supply your own via --deps)"
+    },
+    "fj-table-migration-tool-pg": {
+      "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.0",
+      "dependencies": [
+        "org.postgresql:postgresql:42.7.2"
+      ],
+      "description": "JDBC database table migration tool pre-packaged with the PostgreSQL JDBC driver (42.7.2)"
+    },
+    "fj-table-migration-tool-oracle": {
+      "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.0",
+      "dependencies": [
+        "com.oracle.database.jdbc:ojdbc8:19.3.0.0"
+      ],
+      "description": "JDBC database table migration tool pre-packaged with the Oracle JDBC driver (ojdbc8 19.3.0.0)"
+    },
+    "fj-table-migration-tool-mysql": {
+      "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.0",
+      "dependencies": [
+        "com.mysql:mysql-connector-j:8.3.0"
+      ],
+      "description": "JDBC database table migration tool pre-packaged with the MySQL Connector/J driver (8.3.0)"
+    }
+  }
+}
