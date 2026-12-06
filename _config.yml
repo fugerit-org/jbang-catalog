@@ -1,0 +1,5 @@
+url: "https://jbang.fugerit.org"
+baseurl: ""
+exclude:
+  - pom.xml
+  - jbang-catalog.json
