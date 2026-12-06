@@ -35,7 +35,7 @@ jobs:
           python-version: '3.x'
 
       # Dynamically tracks all Maven Central script-ref tools (including
-      # fj-table-migration-tool, github-issue-export, github-user-exporter)
+      # fj-table-migration-tool, fj-tool, github-issue-export, github-user-exporter)
       # and bundled dependencies configured in jbang-catalog.json.
       - name: Check Maven Central for newer tool and dependency versions
         id: check_updates

@@ -54,6 +54,11 @@
       ],
       "description": "JDBC database table migration tool pre-packaged with the Teradata JDBC driver (20.00.00.18)"
     },
+    "fj-tool": {
+      "script-ref": "org.fugerit.java:fj-tool:8.7.3",
+      "main": "org.fugerit.java.tool.Launcher",
+      "description": "Modular CLI utility and dispatcher for multiple Fugerit system tools and helper handlers."
+    },
     "github-issue-export": {
       "script-ref": "org.fugerit.java:github-issue-export:1.2.0",
       "main": "org.fugerit.java.github.issue.export.GithubIssueExportMain",
