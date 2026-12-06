@@ -26,10 +26,11 @@ jbang fj-table-migration-tool@fugerit-org --help
 
 ## Catalog Index
 
-| Tool Name | Default Alias | Min Java | Description | Docs / Source |
-| :--- | :--- | :--- | :--- | :--- |
-| `fj-table-migration-tool` | `fj-table-migration-tool@fugerit-org` | Java 8+ | Metadata-driven JDBC database table migration CLI utility with pre-packaged database presets | [Guide](docs/tools/fj-table-migration-tool.md) · [GitHub](https://github.com/fugerit-org/fj-table-migration-tool) |
-| `github-user-exporter` | `github-user-exporter@fugerit-org` | Java 21+ | CLI utility to export GitHub repository contributors, collaborators, and user metadata to CSV/XLSX | [Guide](docs/tools/github-user-exporter.md) · [GitHub](https://github.com/fugerit-org/github-user-exporter) |
+| Tool Name | Default Alias | Version | Min Java | Description | Docs / Source |
+| :--- | :--- | :---: | :--- | :--- | :--- |
+| `fj-table-migration-tool` | `fj-table-migration-tool@fugerit-org` | `1.0.1` | Java 8+ | Metadata-driven JDBC database table migration CLI utility with pre-packaged database presets | [Guide](docs/tools/fj-table-migration-tool.md) · [GitHub](https://github.com/fugerit-org/fj-table-migration-tool) |
+| `github-issue-export` | `github-issue-export@fugerit-org` | `1.2.0` | Java 8+ | CLI and GUI utility to export GitHub repository issues and pull requests to Excel (`.xls`/`.xlsx`) | [Guide](docs/tools/github-issue-export.md) · [GitHub](https://github.com/fugerit-org/github-issue-export) |
+| `github-user-exporter` | `github-user-exporter@fugerit-org` | `1.0.0` | Java 21+ | CLI utility to export GitHub repository contributors, collaborators, and user metadata to CSV/XLSX | [Guide](docs/tools/github-user-exporter.md) · [GitHub](https://github.com/fugerit-org/github-user-exporter) |
 
 ## Future Tools
 

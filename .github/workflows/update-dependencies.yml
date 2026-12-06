@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       include_dependencies:
-        description: 'Also check bundled JDBC driver dependencies for updates'
+        description: 'Also check bundled dependencies (JDBC drivers, runtime libraries) for updates'
         required: false
         type: boolean
         default: true
@@ -34,6 +34,9 @@ jobs:
         with:
           python-version: '3.x'
 
+      # Dynamically tracks all Maven Central script-ref tools (including
+      # fj-table-migration-tool, github-issue-export, github-user-exporter)
+      # and bundled dependencies configured in jbang-catalog.json.
       - name: Check Maven Central for newer tool and dependency versions
         id: check_updates
         run: |

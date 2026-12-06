@@ -54,6 +54,14 @@
       ],
       "description": "JDBC database table migration tool pre-packaged with the Teradata JDBC driver (20.00.00.18)"
     },
+    "github-issue-export": {
+      "script-ref": "org.fugerit.java:github-issue-export:1.2.0",
+      "main": "org.fugerit.java.github.issue.export.GithubIssueExportMain",
+      "dependencies": [
+        "org.slf4j:slf4j-simple:2.0.20"
+      ],
+      "description": "Fugerit GitHub Issue Export - CLI and GUI utility to export GitHub repository issues and pull requests to Excel spreadsheets (.xls / .xlsx)."
+    },
     "github-user-exporter": {
       "script-ref": "org.fugerit.java:github-user-exporter:1.0.0",
       "description": "Fugerit GitHub User Exporter - CLI utility to export and analyze GitHub user, organization, and repository metadata."
