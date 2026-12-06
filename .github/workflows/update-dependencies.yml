@@ -1,0 +1,68 @@
+name: Update Catalog Dependencies
+
+on:
+  schedule:
+    # Run weekly every Monday at 06:00 UTC
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      include_dependencies:
+        description: 'Also check bundled JDBC driver dependencies for updates'
+        required: false
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-catalog-dependencies
+  cancel-in-progress: false
+
+jobs:
+  update-dependencies:
+    name: Check Maven Central & Open PR
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Check Maven Central for newer tool and dependency versions
+        id: check_updates
+        run: |
+          EXTRA_ARGS=""
+          if [[ "${{ github.event_name }}" == "workflow_dispatch" && "${{ inputs.include_dependencies }}" == "false" ]]; then
+            EXTRA_ARGS="--tools-only"
+          fi
+          python3 .github/scripts/update-dependencies.py \
+            --pr-body-file "${{ runner.temp }}/pr-body.md" \
+            $EXTRA_ARGS
+
+      - name: Validate updated jbang-catalog.json syntax
+        if: steps.check_updates.outputs.has_updates == 'true'
+        run: jq empty jbang-catalog.json
+
+      - name: Create Pull Request
+        if: steps.check_updates.outputs.has_updates == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          base: main
+          branch: chore/update-catalog-deps
+          delete-branch: true
+          title: 'chore(deps): bump tool versions in jbang catalog'
+          commit-message: |
+            chore(deps): bump tool versions in jbang catalog
+
+            Update artifact versions in jbang-catalog.json, CHANGELOG.md,
+            and catalog documentation from Maven Central.
+          body-path: ${{ runner.temp }}/pr-body.md
+          labels: |
+            dependencies
+            jbang
