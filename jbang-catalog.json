@@ -59,6 +59,60 @@
       "main": "org.fugerit.java.tool.Launcher",
       "description": "Modular CLI utility and dispatcher for multiple Fugerit system tools and helper handlers."
     },
+    "fj-tool-charset-correct": {
+      "script-ref": "org.fugerit.java:fj-tool:8.7.3",
+      "main": "org.fugerit.java.tool.Launcher",
+      "arguments": [
+        "--tool",
+        "charset-correct"
+      ],
+      "description": "Fix file character encoding for a single file or recursively across folders via fj-tool"
+    },
+    "fj-tool-fixed-config-extract": {
+      "script-ref": "org.fugerit.java:fj-tool:8.7.3",
+      "main": "org.fugerit.java.tool.Launcher",
+      "arguments": [
+        "--tool",
+        "fixed-config-extract"
+      ],
+      "description": "Extract fixed-width file XML field configuration from an Excel (.xlsx) spreadsheet via fj-tool"
+    },
+    "fj-tool-fixed-to-xls": {
+      "script-ref": "org.fugerit.java:fj-tool:8.7.3",
+      "main": "org.fugerit.java.tool.Launcher",
+      "arguments": [
+        "--tool",
+        "fixed-to-xls"
+      ],
+      "description": "Convert a fixed-width text file into an Excel (.xls) spreadsheet via fj-tool"
+    },
+    "fj-tool-export-query": {
+      "script-ref": "org.fugerit.java:fj-tool:8.7.3",
+      "main": "org.fugerit.java.tool.Launcher",
+      "arguments": [
+        "--tool",
+        "export-query"
+      ],
+      "description": "Execute a SQL query over JDBC and export the result set to an HTML table via fj-tool"
+    },
+    "fj-tool-send-mail": {
+      "script-ref": "org.fugerit.java:fj-tool:8.7.3",
+      "main": "org.fugerit.java.tool.Launcher",
+      "arguments": [
+        "--tool",
+        "send-mail"
+      ],
+      "description": "Send a plain-text or HTML email via SMTP (with dry-run test support) via fj-tool"
+    },
+    "fj-tool-logger-test": {
+      "script-ref": "org.fugerit.java:fj-tool:8.7.3",
+      "main": "org.fugerit.java.tool.Launcher",
+      "arguments": [
+        "--tool",
+        "logger-test"
+      ],
+      "description": "Emit sample ERROR, WARN, INFO, and DEBUG log messages to verify logging via fj-tool"
+    },
     "github-issue-export": {
       "script-ref": "org.fugerit.java:github-issue-export:1.2.0",
       "main": "org.fugerit.java.github.issue.export.GithubIssueExportMain",
