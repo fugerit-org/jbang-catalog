@@ -8,51 +8,51 @@
     "fj-table-migration-tool-pg": {
       "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.1",
       "dependencies": [
-        "org.postgresql:postgresql:42.7.2"
+        "org.postgresql:postgresql:42.7.15"
       ],
-      "description": "JDBC database table migration tool pre-packaged with the PostgreSQL JDBC driver (42.7.2)"
+      "description": "JDBC database table migration tool pre-packaged with the PostgreSQL JDBC driver (42.7.15)"
     },
     "fj-table-migration-tool-oracle": {
       "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.1",
       "dependencies": [
-        "com.oracle.database.jdbc:ojdbc8:19.3.0.0"
+        "com.oracle.database.jdbc:ojdbc8:23.26.4.0.0"
       ],
-      "description": "JDBC database table migration tool pre-packaged with the Oracle JDBC driver (ojdbc8 19.3.0.0)"
+      "description": "JDBC database table migration tool pre-packaged with the Oracle JDBC driver (ojdbc8 23.26.4.0.0)"
     },
     "fj-table-migration-tool-mysql": {
       "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.1",
       "dependencies": [
-        "com.mysql:mysql-connector-j:8.3.0"
+        "com.mysql:mysql-connector-j:26.10.0"
       ],
-      "description": "JDBC database table migration tool pre-packaged with the MySQL Connector/J driver (8.3.0)"
+      "description": "JDBC database table migration tool pre-packaged with the MySQL Connector/J driver (26.10.0)"
     },
     "fj-table-migration-tool-mariadb": {
       "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.1",
       "dependencies": [
-        "org.mariadb.jdbc:mariadb-java-client:3.3.3"
+        "org.mariadb.jdbc:mariadb-java-client:4.0.0"
       ],
-      "description": "JDBC database table migration tool pre-packaged with the MariaDB JDBC driver (3.3.3)"
+      "description": "JDBC database table migration tool pre-packaged with the MariaDB JDBC driver (4.0.0)"
     },
     "fj-table-migration-tool-sqlserver": {
       "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.1",
       "dependencies": [
-        "com.microsoft.sqlserver:mssql-jdbc:12.8.1.jre8"
+        "com.microsoft.sqlserver:mssql-jdbc:13.6.3.jre8"
       ],
-      "description": "JDBC database table migration tool pre-packaged with the Microsoft SQL Server JDBC driver (12.8.1.jre8)"
+      "description": "JDBC database table migration tool pre-packaged with the Microsoft SQL Server JDBC driver (13.6.3.jre8)"
     },
     "fj-table-migration-tool-db2": {
       "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.1",
       "dependencies": [
-        "com.ibm.db2:jcc:11.5.9.0"
+        "com.ibm.db2:jcc:12.1.5.0"
       ],
-      "description": "JDBC database table migration tool pre-packaged with the IBM Db2 JDBC driver (11.5.9.0)"
+      "description": "JDBC database table migration tool pre-packaged with the IBM Db2 JDBC driver (12.1.5.0)"
     },
     "fj-table-migration-tool-teradata": {
       "script-ref": "org.fugerit.java:fj-table-migration-tool:1.0.1",
       "dependencies": [
-        "com.teradata.jdbc:terajdbc:20.00.00.18"
+        "com.teradata.jdbc:terajdbc:20.00.00.63"
       ],
-      "description": "JDBC database table migration tool pre-packaged with the Teradata JDBC driver (20.00.00.18)"
+      "description": "JDBC database table migration tool pre-packaged with the Teradata JDBC driver (20.00.00.63)"
     },
     "fj-tool": {
       "script-ref": "org.fugerit.java:fj-tool:8.7.3",
@@ -114,7 +114,7 @@
       "description": "Emit sample ERROR, WARN, INFO, and DEBUG log messages to verify logging via fj-tool"
     },
     "github-issue-export": {
-      "script-ref": "org.fugerit.java:github-issue-export:1.2.0",
+      "script-ref": "org.fugerit.java:github-issue-export:1.3.0",
       "main": "org.fugerit.java.github.issue.export.GithubIssueExportMain",
       "dependencies": [
         "org.slf4j:slf4j-simple:2.0.20"

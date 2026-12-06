@@ -1,11 +1,11 @@
-# `github-issue-export` (v1.2.0)
+# `github-issue-export` (v1.3.0)
 
 [Back to Catalog Index](../../README.md)
 
 Fugerit GitHub Issue Export is a CLI and desktop GUI utility to export issues (and pull requests returned by the GitHub Issues API) from a GitHub repository into formatted Excel spreadsheets (`.xls` or `.xlsx`).
 
 - **Repository:** [fugerit-org/github-issue-export](https://github.com/fugerit-org/github-issue-export)
-- **Maven Central Artifact:** `org.fugerit.java:github-issue-export:1.2.0`
+- **Maven Central Artifact:** `org.fugerit.java:github-issue-export:1.3.0`
 - **Main Class:** `org.fugerit.java.github.issue.export.GithubIssueExportMain`
 - **Runtime Compatibility:** Java 8+ (automatically resolved by JBang)
 
