@@ -152,7 +152,7 @@ Use JBang's `--deps` (for Maven Central artifacts) or `--cp` (for local JARs or 
 Inject a JDBC driver from Maven Central on the fly for `fj-tool-export-query`:
 
 ```bash
-jbang --deps org.postgresql:postgresql:42.7.2 \
+jbang --deps org.postgresql:postgresql:42.7.15 \
   fj-tool-export-query@fugerit-org \
   --jdbc-drv org.postgresql.Driver \
   --jdbc-url jdbc:postgresql://localhost:5432/mydb \
