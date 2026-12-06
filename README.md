@@ -24,6 +24,15 @@ jbang alias list fugerit-org
 jbang fj-table-migration-tool@fugerit-org --help
 ```
 
+> [!TIP]
+> **Refreshing a stale catalog or tool version:** JBang caches remote catalog files and resolved artifacts locally. To clear the cache and reload the latest `fugerit-org` catalog definitions, run:
+> ```bash
+> jbang cache clear
+> jbang catalog update
+> jbang --fresh alias list fugerit-org
+> ```
+> You can also pass `--fresh` to any single invocation (e.g., `jbang --fresh <alias>@fugerit-org --help`) to bypass cached resources without clearing the entire cache.
+
 ## Catalog Index
 
 | Tool Name | Default Alias | Version | Min Java | Description | Docs / Source |
