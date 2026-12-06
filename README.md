@@ -1,5 +1,9 @@
 # fugerit-org JBang Catalog
 
+[![Keep a Changelog v1.1.0 badge](https://img.shields.io/badge/changelog-Keep%20a%20Changelog%20v1.1.0-%23E05735)](https://github.com/fugerit-org/github-user-exporter/blob/master/CHANGELOG.md)
+[![Fugerit JBang Catalog](https://img.shields.io/badge/jbang%20catalog-fugerit--org-0052cc?logo=jbang&logoColor=white)](https://jbang.fugerit.org)
+[![license](https://img.shields.io/badge/License-Apache%20License%202.0-teal.svg)](https://opensource.org/licenses/Apache-2.0)
+
 `fugerit-org/jbang-catalog` is the official, zero-install [JBang](https://www.jbang.dev/) distribution channel for CLI utilities developed by the [Fugerit](https://github.com/fugerit-org) project.
 
 Every tool published in this catalog can be executed directly from Maven Central using the `@fugerit-org` shorthand—no manual downloads, local builds, or classpath setup required:
