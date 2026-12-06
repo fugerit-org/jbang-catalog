@@ -214,6 +214,20 @@ jbang github-user-exporter@fugerit-org \
   -t "$GITHUB_TOKEN"
 ```
 
+### Running Behind a Proxy
+
+Pass standard JVM HTTPS proxy system properties before the alias (omit `-Dhttps.proxyUser` and `-Dhttps.proxyPassword` if your proxy does not require authentication):
+
+```bash
+jbang \
+  -Dhttps.proxyHost=${PROXY_HOST} -Dhttps.proxyPort=${PROXY_PORT} -Dhttps.proxyUser=${PROXY_USER} -Dhttps.proxyPassword=${PROXY_PASSWORD} \
+  github-user-exporter@fugerit-org \
+  --owner fugerit-org \
+  --repo fj-doc \
+  --format csv \
+  --output ./fj-doc-export.csv
+```
+
 ### Authentication & Rate Limits
 
 - Passing a GitHub Personal Access Token via `--token` / `-t` (for example, sourcing it from your `GITHUB_TOKEN` environment variable via `--token "$GITHUB_TOKEN"`) is strongly recommended.
