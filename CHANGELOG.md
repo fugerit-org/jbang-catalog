@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Automated dependency update (2026-12-07):
+  - Updated `org.fugerit.java:fj-table-migration-tool` from `1.0.1` to `1.0.2`.
 - Automated dependency update (2026-12-06):
   - Updated `org.fugerit.java:github-issue-export` from `1.2.0` to `1.3.0`.
   - Updated `com.ibm.db2:jcc` from `11.5.9.0` to `12.1.5.0`.
