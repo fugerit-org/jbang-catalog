@@ -56,6 +56,18 @@ jbang github-issue-export@fugerit-org \
   --xls-file ./issues-report.xlsx
 ```
 
+Export issues to `.xlsx` and prepend Created Date and Closed Date ISO formula columns (`--calc-time true` or `-ct 1`):
+
+```bash
+jbang github-issue-export@fugerit-org \
+  --gui 0 \
+  --owner <owner> \
+  --repo <repo> \
+  --state all \
+  --calc-time true \
+  --xls-file ./issues-report.xlsx
+```
+
 Launch the interactive desktop GUI:
 
 ```bash
@@ -74,6 +86,7 @@ jbang github-issue-export@fugerit-org
 | `--limit` | No | `100` | Maximum number of issues fetched per GitHub API page |
 | `--lang` | No | System locale / `en` | Report header and date localization (`en` or `it`) |
 | `--assignee_date_mode` | No | `all` | Assignee date lookup mode: `all`, `skip`, `cache`, or `skip-closed` (`skip` is fastest) |
+| `--calc-time` / `-ct` | No | `false` | Prepends Created Date and Closed Date ISO formula columns when `true` / `1` |
 | `--github-token` | No | — | GitHub Personal Access Token sent as a `Bearer` token |
 | `--help` | No | — | Print parameter help and exit |
 
