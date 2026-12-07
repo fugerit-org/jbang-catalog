@@ -1,11 +1,11 @@
-# `fj-table-migration-tool` (v1.0.1)
+# `fj-table-migration-tool` (v1.0.2)
 
 [Back to Catalog Index](../../README.md)
 
 A lightweight, JDBC-based command-line utility for migrating database table data across relational databases.
 
 - **Repository:** [fugerit-org/fj-table-migration-tool](https://github.com/fugerit-org/fj-table-migration-tool)
-- **Maven Central Artifact:** `org.fugerit.java:fj-table-migration-tool:1.0.1`
+- **Maven Central Artifact:** `org.fugerit.java:fj-table-migration-tool:1.0.2`
 - **Runtime Compatibility:** Java 8+ (automatically resolved by JBang)
 
 ## Quick Cheat-Sheet
@@ -48,18 +48,18 @@ jbang fj-table-migration-tool@fugerit-org --config migration.properties
 
 ## Database-Specific Aliases
 
-To simplify day-to-day usage, the catalog provides pre-packaged aliases that automatically inject common JDBC drivers onto the classpath alongside `org.fugerit.java:fj-table-migration-tool:1.0.1`:
+To simplify day-to-day usage, the catalog provides pre-packaged aliases that automatically inject common JDBC drivers onto the classpath alongside `org.fugerit.java:fj-table-migration-tool:1.0.2`:
 
 | Alias | Version | Pre-Bundled JDBC Driver | Description |
 | :--- | :--- | :--- | :--- |
-| `fj-table-migration-tool` | `1.0.1` | *None (bring your own via `--deps`)* | Base distribution without bundled JDBC drivers |
-| `fj-table-migration-tool-pg` | `1.0.1` | `org.postgresql:postgresql:42.7.15` | Pre-packaged with the PostgreSQL JDBC driver |
-| `fj-table-migration-tool-oracle` | `1.0.1` | `com.oracle.database.jdbc:ojdbc8:23.26.4.0.0` | Pre-packaged with the Oracle JDBC driver (`ojdbc8`) |
-| `fj-table-migration-tool-mysql` | `1.0.1` | `com.mysql:mysql-connector-j:26.10.0` | Pre-packaged with the MySQL Connector/J driver |
-| `fj-table-migration-tool-mariadb` | `1.0.1` | `org.mariadb.jdbc:mariadb-java-client:4.0.0` | Pre-packaged with the MariaDB JDBC driver |
-| `fj-table-migration-tool-sqlserver` | `1.0.1` | `com.microsoft.sqlserver:mssql-jdbc:13.6.3.jre8` | Pre-packaged with the Microsoft SQL Server JDBC driver |
-| `fj-table-migration-tool-db2` | `1.0.1` | `com.ibm.db2:jcc:12.1.5.0` | Pre-packaged with the IBM Db2 JDBC driver |
-| `fj-table-migration-tool-teradata` | `1.0.1` | `com.teradata.jdbc:terajdbc:20.00.00.63` | Pre-packaged with the Teradata JDBC driver |
+| `fj-table-migration-tool` | `1.0.2` | *None (bring your own via `--deps`)* | Base distribution without bundled JDBC drivers |
+| `fj-table-migration-tool-pg` | `1.0.2` | `org.postgresql:postgresql:42.7.15` | Pre-packaged with the PostgreSQL JDBC driver |
+| `fj-table-migration-tool-oracle` | `1.0.2` | `com.oracle.database.jdbc:ojdbc8:23.26.4.0.0` | Pre-packaged with the Oracle JDBC driver (`ojdbc8`) |
+| `fj-table-migration-tool-mysql` | `1.0.2` | `com.mysql:mysql-connector-j:26.10.0` | Pre-packaged with the MySQL Connector/J driver |
+| `fj-table-migration-tool-mariadb` | `1.0.2` | `org.mariadb.jdbc:mariadb-java-client:4.0.0` | Pre-packaged with the MariaDB JDBC driver |
+| `fj-table-migration-tool-sqlserver` | `1.0.2` | `com.microsoft.sqlserver:mssql-jdbc:13.6.3.jre8` | Pre-packaged with the Microsoft SQL Server JDBC driver |
+| `fj-table-migration-tool-db2` | `1.0.2` | `com.ibm.db2:jcc:12.1.5.0` | Pre-packaged with the IBM Db2 JDBC driver |
+| `fj-table-migration-tool-teradata` | `1.0.2` | `com.teradata.jdbc:terajdbc:20.00.00.63` | Pre-packaged with the Teradata JDBC driver |
 
 ### Preset Execution Examples
 
