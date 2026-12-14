@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Automated dependency update (2026-12-14):
+  - Updated `org.fugerit.java:fj-table-migration-tool` from `1.0.2` to `1.1.0`.
+  - Updated `com.teradata.jdbc:terajdbc` from `20.00.00.63` to `20.00.00.65`.
 - Automated dependency update (2026-12-07):
   - Updated `org.fugerit.java:fj-table-migration-tool` from `1.0.1` to `1.0.2`.
 - Automated dependency update (2026-12-06):
